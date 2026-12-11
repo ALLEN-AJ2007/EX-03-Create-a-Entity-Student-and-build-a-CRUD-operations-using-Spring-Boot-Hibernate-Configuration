@@ -165,3 +165,21 @@ public class DemoApplication {
         SpringApplication.run(DemoApplication.class, args);
     }
 }
+
+
+
+<img width="1917" height="1075" alt="712464719-42762cc2-5f43-4551-a715-9c14e76958c3" src="https://github.com/user-attachments/assets/10410a3f-7541-4daa-aac4-b0ba31c1e038" />
+
+<img width="1915" height="1075" alt="712466291-0991a382-0c26-457d-92f1-fd0c9fe19884" src="https://github.com/user-attachments/assets/03e8d69e-e0d4-4c0b-b896-3349a93f0d4b" />
+
+
+
+<img width="1916" height="1076" alt="712466900-23595138-2675-49c7-82b2-b803e2c26496" src="https://github.com/user-attachments/assets/4cac234c-eb8c-4125-953e-bce9552c83ff" />
+
+<img width="1917" height="1076" alt="712479421-7aec084e-829c-44c3-8ef8-c02ed3da952f" src="https://github.com/user-attachments/assets/4b2479c1-adac-402d-b65b-d077d5c92016" />
+
+
+
+
+<img width="1917" height="1078" alt="712480929-3783b15a-1e4e-4c08-910e-7ea010ac9126" src="https://github.com/user-attachments/assets/82b50399-8f02-4293-b253-66c96823cbea" />
+
